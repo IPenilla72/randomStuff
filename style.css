@@ -1,0 +1,103 @@
+*{
+    margin: 0px;
+    border: 0px;
+    background-color: #fdf7e9;
+    overflow-x: hidden;
+}
+
+#logo{
+    margin-top:25px;
+    margin-left:25px;
+    height: 40px;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+}
+
+.logoText{
+    color: #39756e;
+    font-size: 22px;
+    font-weight: 500;
+    padding-top: 10px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.header h4{
+    margin-top: 30px;
+    width: 100%;
+    height: 40px;
+    text-align: left;
+    padding-top: 15px;
+    padding-left: 15px;
+    background-color: #39756e;
+    font-size: 20px;
+    font-weight: lighter;
+    border: 1px solid black;
+}
+
+.header a{
+    color: rgb(255, 255, 255);
+    background-color: #39756e;
+    text-decoration: none;
+}
+
+#aboutus a{
+    text-align: right;
+}
+
+.header a:hover{
+    text-decoration-line: underline;
+}
+
+.mission-statement h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: #39766f;
+}
+
+.mission-statement p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: auto;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #39766f;
+}
+
+.description{
+    margin-bottom: 10px;
+    text-align: center;
+    box-sizing: content-box;
+    color: #39766f;
+}
+
+.description h3{
+    font-size: 40px;
+    margin-top: 70px;
+    margin-bottom: 10px;
+    box-sizing: content-box;
+    color: #39766f;
+}
+
+.description p{
+    color: #39766f;
+    font-size: 20px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    height: 140px;
+    text-align: center;
+    overflow-wrap:break-word;
+    margin-bottom: 20px;
+}
+
+.mission-statement p{
+    text-align:center;
+    font-weight: 200;
+    font-size: 20px;
+    margin-left: 25%;
+    margin-right: 25%;
+}
